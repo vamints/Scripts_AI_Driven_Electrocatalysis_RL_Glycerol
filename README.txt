@@ -1,0 +1,21 @@
+The scripts are supporting to AI-Driven Electrocatalysis: Adaptive Control of the Glycerol Oxidation Reaction via Reinforcement Learning. DOI: 10.26434/chemrxiv-2025-kxg13/v2
+The data sets will be available through Zenodo.org
+
+Structure of the Repository:
+
+scripts
+├── AI Model
+│   ├── AI Model Evalutation.ipynb (Script to perform simulations of entire experiments and populate the folder experiment_simulations)
+│   ├── AI Model Training.ipynb (Script to train the RNN AI Model)
+│   ├── Analyze Checkpoints.ipynb (File to evaluate the performance of all cross validation losses and populate performance_summary.csv)
+│   └── Preprocess Data.ipynb (Script to preprocess data and assemble the buffers)
+├── DRQN - Potentiostat
+│   ├── Buffers (Folder with the class for the buffer)
+│   ├── RL_components (Folder with the classes for the DRQN and the Epsilon Greedy Policy)
+│   ├── LaunchAI.py (Main program that launches the AI experiment and governs its auto-reboot)
+│   └── MultiThread_DRQN_Training.py (The program that does the experiment, called from LauchAI)
+├── DRQN - Simulator
+│   ├── DRQN Training Simulation Kinetic Model.ipynb (Simulated experiment with DRQN on the Kinetic Model Simulator Sandbox) 
+│   ├── Training Simulator Perfect Pulse.ipynb (Numerical solver for the ideal pulse on the Kinetic Model Simulator Sandbox) 
+└── Figures (Folder with multiple ipynb for different Figures in the Main Manuscript and SI)
+
