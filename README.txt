@@ -1,5 +1,8 @@
-The scripts are supporting to AI-Driven Electrocatalysis: Adaptive Control of the Glycerol Oxidation Reaction via Reinforcement Learning. DOI: 10.26434/chemrxiv-2025-kxg13/v2
-The data sets will be available through Zenodo.org
+The scripts are supporting to: AI-Driven Electrocatalysis: Reinforcement Learning-Based Control and Theoretical Modeling of the Glycerol Oxidation Reaction
+
+The preprint is available on ChemRxiv, https://chemrxiv.org/doi/full/10.26434/chemrxiv-2025-kxg13/v2 (DOI:10.26434/chemrxiv-2025-kxg13/v2)
+
+The datasets are available via Zenodo, https://zenodo.org/records/21035955, (DOI:10.5281/zenodo.21035955)
 
 Structure of the Repository:
 
